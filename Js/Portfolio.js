@@ -1,0 +1,1 @@
+const mobileMenuBtn = document.querySelector('.mobile-menu-btn');

@@ -1,0 +1,35 @@
+.about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    background: var(--secondary-color);
+}
+.about-image img{
+    width: 34vw;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+     box-shadow: 00 0 10px 4px rgb(34, 83, 90), 0 0 40px 11px rgba(53, 137, 139, 0.616), 0 0 60px 21px rgba(13, 23, 26, 0.267);
+animation: pulse 3s infinite ease-in-out;
+
+}
+.heading{
+    color: aliceblue;
+    text-align: center;
+    font-size: 3.5rem;
+}
+.about-content h2{
+    text-align: center;
+    line-height: 1.2;
+}
+.about-content p{
+    color: aliceblue;
+    font-size: 1.1rem;
+    margin: 3rem;
+}
+.about-content .btn a{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}

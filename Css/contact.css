@@ -1,0 +1,106 @@
+.container{
+    margin-top: 80px;
+      width: 900px;
+    background-color: white;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    gap: 0.8rem;
+    border-radius: 5px;
+    box-shadow:rgb(33, 216, 223) 0px 5px 15px;
+    overflow: hidden;
+}
+.forms{
+    height: 100%;
+}
+.info{
+    height: 100%;
+    background-color: aliceblue;
+    padding: 4%;
+ 
+}
+.body{
+display: flex;
+flex-direction: column;
+height:40px ;
+}
+.body .content{
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+}
+.body .content a{
+    position: ;
+}
+.body .content p{
+    left: 10%;
+    top: 0;
+}
+input {
+     padding: 8px 12px;
+    border: 0.8px solid rgb(128, 126,128);
+    border-radius: 5px;
+}
+textarea{
+    width: 100%;
+    padding-bottom:30pxpx 0;
+    border: none;
+    font-weight: bold;
+    margin-top: 6px;
+    margin-bottom:15px ;
+    resize: none;
+    border: 1px solid rgb(33, 41, 41);
+    border-radius: 5px;
+}
+.forms > button{
+     display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 8px 12px;
+    border: 0.8px solid rgb(128,128, 128);
+    border-radius: 5px;
+}
+.forms form{
+        padding: 1rem;
+display: flex;
+flex-direction: column;
+gap: 1.5rem;
+}
+.container .heading{
+    color: aliceblue;
+}
+.socialMedia{
+    justify-content: center;
+    align-items: center;
+       text-align: center;
+}
+.socialMedia a{
+
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 3.4rem;
+    height: 3.4rem;
+    background: rgb(162, 194, 194);
+    border-radius: 50%;
+    font-size: 1rem;
+    color: var(--main-color);
+    margin: 3rem 1.5rem 2.5rem 0;
+    animation: 0.3s ease;
+    -webkit-transition: 0.3s ease;
+    -moz-transition: 0.3s ease;
+    -ms-transition: 0.3s ease;
+    -o-transition: 0.3s ease;
+}
+.socialMedia a:hover{
+    background-color: var(--main-color);
+    color: var(--second-bg-color);
+}
+.social{
+    display: flex;
+    gap: 1rem;
+    margin: 20px;
+}
+.social a{
+    font-size: 20px;
+}
